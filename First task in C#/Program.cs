@@ -4,7 +4,7 @@ class Program
 {
     static void Main()
     {
-        // 1️⃣ إدخال عدد الطلاب
+
         Console.Write("Enter number of students: ");
         int numStudents = int.Parse(Console.ReadLine());
 
@@ -38,7 +38,7 @@ class Program
             switch (choice)
             {
                 case 1:
-                    // 4️⃣ عرض جميع الطلاب وتصنيف درجاتهم
+         
                     Console.WriteLine("\n--- All Students ---");
                     for (int i = 0; i < numStudents; i++)
                     {
